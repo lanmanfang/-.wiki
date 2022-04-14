@@ -7,6 +7,7 @@ https://brcomic.fun
 
 ### 当前可用地址
 https://brcomic.space 
+
 https://brcomic.sbs
 
 ***
