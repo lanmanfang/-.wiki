@@ -3,10 +3,11 @@
 
 ***
 ## 永久地址（大陆用户需科学上网）
-https://brcomic.club
+https://brcomic.fun 
 
 ### 当前可用地址
-https://brcomic.cyou
+https://brcomic.space 
+https://brcomic.sbs
 
 ***
 
